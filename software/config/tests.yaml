@@ -1,0 +1,19 @@
+serial:
+  port: COM3
+  baudrate: 115200
+rssi_vs_attenuation:
+  attenuation_db: [0, 10, 20, 30, 40, 50]
+  tx_power_dbm: [14]
+  repeats: 5
+packet_loss_vs_interference:
+  interference_level: [0, 1, 2, 3]
+  packet_count: 200
+power_vs_battery:
+  tx_power_dbm: [2, 8, 14]
+  duration_s: 60
+frequency_drift:
+  nominal_hz: 868100000
+  temperature_c: [20, 30, 40, 50]
+ber_testing:
+  snr_db: [0, 2, 4, 6, 8, 10]
+  bits: 5000

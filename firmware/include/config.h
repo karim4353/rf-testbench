@@ -1,0 +1,4 @@
+#pragma once
+#define DEFAULT_FREQ_HZ 868100000UL
+#define DEFAULT_TX_DBM 14
+#define UART_BAUDRATE 115200
